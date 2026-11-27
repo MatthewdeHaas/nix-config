@@ -36,6 +36,7 @@
 			cl = "claude";
 			t = "tmux";
 			cb = "cargo build";
+			cbr = "cargo build --release";
 			cr = "cargo run";
 		};
 
