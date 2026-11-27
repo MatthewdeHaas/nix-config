@@ -35,6 +35,8 @@
 			e = "exit";
 			cl = "claude";
 			t = "tmux";
+			cb = "cargo build";
+			cr = "cargo run";
 		};
 
 		# Shell history
