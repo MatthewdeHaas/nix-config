@@ -55,9 +55,6 @@
 			(builtins.readFile ./shell/prompt.zsh)
 			(builtins.readFile ./shell/functions.zsh)
 			(builtins.readFile ./shell/nix-helpers.zsh)
-			''
-
-			''
 		];
 
 	};
