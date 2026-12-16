@@ -57,6 +57,9 @@
 			(builtins.readFile ./shell/nix-helpers.zsh)
 			''
 				[ -f ~/.zshrc.local ] && source ~/.zshrc.local
+				if command -v security >/dev/null 2>&1; then
+					export ANTHROPIC_API_KEY="$(security find-generic-password -ws anthropic-api-key 2>/dev/null)"
+				fi
 			''
 		];
 
@@ -75,5 +78,4 @@
 			log_format = "";
 		};
 	};
-
 }
