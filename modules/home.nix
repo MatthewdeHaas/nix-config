@@ -12,6 +12,7 @@
 		# ./zathura.nix
 		./tex.nix
 		./jj.nix
+		./pi.nix
 	];
 
 
@@ -89,4 +90,8 @@
 			then pkgs.pinentry_mac
 			else pkgs.pinentry-gnome3;
 	};
+
+	targets.darwin.linkApps.enable = false;
+	targets.darwin.copyApps.enable = pkgs.stdenv.isDarwin;
+
 }

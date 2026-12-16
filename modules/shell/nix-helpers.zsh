@@ -2,7 +2,7 @@ NIX_CONFIG_DIR="$HOME/nix-config"
 
 nixswitch() {
 	local profile=${1:-macbook}
-	home-manager switch --option warn-dirty false --flake "$NIX_CONFIG_DIR#$profile" &>/dev/null
+	home-manager switch --option warn-dirty false --flake "$NIX_CONFIG_DIR#$profile"
 }
 
 nixsync() {
