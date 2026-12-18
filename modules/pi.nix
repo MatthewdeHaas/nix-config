@@ -31,15 +31,6 @@
     '';
   };
 
-	# Read the Anthropic key from the MacOS keychain
-  home.file.".pi/agent/auth.json".text = builtins.toJSON {
-		force = true;
-    anthropic = {
-      type = "api_key";
-      key = "!security find-generic-password -ws 'anthropic-api-key'";
-    };
-  };
-
   # Alias for read-only sessions
   home.shellAliases = {
     pi-study = "pi --tools read";
