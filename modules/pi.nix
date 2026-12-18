@@ -35,6 +35,7 @@
 
   # Alias for read-only sessions
   home.shellAliases = {
-    pi-study = "pi --tools read";
+    pi = "TERM=xterm-kitty pi";
+    pi-study = "TERM=xterm-kitty pi --tools read";
   };
 }
