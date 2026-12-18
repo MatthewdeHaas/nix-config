@@ -21,7 +21,7 @@
 
 	home.username = user;
 	home.homeDirectory = 
-		if pkgs.stdenv.isDarwin
+		if pkgs.stdenv.hostPlatform.isDarwin
 		then "/Users/${user}"
 		else "/home/${user}";
 	home.stateVersion = "23.11";
@@ -55,7 +55,7 @@
 
 		# Security/Secrets
 		gnupg
-		(if pkgs.stdenv.isDarwin then pinentry_mac else pinentry-gnome3)
+		(if pkgs.stdenv.hostPlatform.isDarwin then pinentry_mac else pinentry-gnome3)
 
 		# Cloud Infrastructure
 		doctl
@@ -68,7 +68,7 @@
 		poppler
 		ghostscript
 		tesseract
-	] ++ lib.optionals pkgs.stdenv.isLinux [
+	] ++ lib.optionals pkgs.stdenv.hostPlatform.isLinux [
 		bluetui
 		protonvpn-cli
 		protonvpn-gui
@@ -86,12 +86,12 @@
 		enable = true;
 		defaultCacheTtl = 1800;
 		pinentry.package = 
-			if pkgs.stdenv.isDarwin
+			if pkgs.stdenv.hostPlatform.isDarwin
 			then pkgs.pinentry_mac
 			else pkgs.pinentry-gnome3;
 	};
 
 	targets.darwin.linkApps.enable = false;
-	targets.darwin.copyApps.enable = pkgs.stdenv.isDarwin;
+	targets.darwin.copyApps.enable = pkgs.stdenv.hostPlatform.isDarwin;
 
 }
