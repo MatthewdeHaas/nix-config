@@ -4,7 +4,7 @@
 	programs.tmux = {
 		enable = true;
 		shell = "${pkgs.zsh}/bin/zsh";
-		terminal = "xterm-kitty";
+		terminal = "tmux-256color";
 		mouse = true;
 
 		# Theme + config
@@ -32,9 +32,9 @@
       set -ga terminal-overrides ",xterm-256color:Tc"
 
 			# For PI
-			set -g extended-keys always
-			set -g extended-keys-format csi-u
-			set -as terminal-features 'xterm*:extkeys'
+      set -g extended-keys always
+      set -g extended-keys-format csi-u
+      set -as terminal-features 'xterm-kitty:extkeys'
     '';
 	};
 }
