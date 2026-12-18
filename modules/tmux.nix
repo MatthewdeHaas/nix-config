@@ -30,6 +30,10 @@
 
       # Fix colors
       set -ga terminal-overrides ",xterm-256color:Tc"
+
+			# For PI
+			set -g extended-keys on
+			set -as terminal-features 'xterm*:extkeys'
     '';
 	};
 }
