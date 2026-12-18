@@ -24,6 +24,7 @@
       ];
       packages = [
         "npm:@monotykamary/pi-math"
+        "git:github.com/kyaulabs/pi-images"
       ];
     };
 
