@@ -35,6 +35,10 @@
       set -g extended-keys always
       set -g extended-keys-format csi-u
       set -as terminal-features 'xterm-kitty:extkeys'
+
+      # Allow Kitty inline graphics (used by pi-math) to pass through tmux
+      set -g allow-passthrough on
+      set -ga update-environment "TERM_PROGRAM"
     '';
 	};
 }
