@@ -17,6 +17,8 @@
       defaultThinkingLevel = "low";
 
       enabledModels = [
+				"google/gemini-4-hydrogen"
+				"google/gemini-3.8-flash"
         "anthropic/claude-haiku-5-5"
         "anthropic/claude-sonnet-5-5"
       ];
