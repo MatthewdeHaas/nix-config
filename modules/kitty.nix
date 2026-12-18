@@ -37,6 +37,11 @@
 			detect_urls = "yes";
 		};
 
+		# Send CSI-u sequence for Shift+Enter so tmux and Pi recognize it
+		keybindings = {
+			"shift+enter" = "send_text all \\x1b[13;2u";
+		};
+
 		# Misc. 
 		extraConfig = ''
 			# Allow scrolling to send actual up/down keys
