@@ -9,7 +9,6 @@
 		./tmux.nix
 		./git.nix
 		./eza.nix
-		# ./zathura.nix
 		./tex.nix
 		./jj.nix
 		./pi.nix
@@ -34,20 +33,13 @@
 		fzf
 		ripgrep
 		fd
+		tokei
 		fastfetch
 		pstree
 		watch
 		fswatch
 		pandoc
 		pass
-
-		# Languages + Runtimes
-		pnpm
-		bun
-		python314
-		uv
-		R
-		solc
 
 		# Development Tools
 		gh
@@ -59,12 +51,10 @@
 
 		# Cloud Infrastructure
 		doctl
-		kubo
 
 		# Media Tools
 		ffmpeg
 		mpv
-		# zathura  # temporarily disabled — appstream build broken on macOS in current nixpkgs
 		poppler
 		ghostscript
 		tesseract
